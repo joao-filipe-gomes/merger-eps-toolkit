@@ -2,6 +2,8 @@
 
 Does an acquisition raise or lower the buyer's earnings per share, and what can the market do with that number? This library answers it for a deal paid with new shares, with debt-financed cash, or a mix. It comes from a postgraduate mergers-and-acquisitions course, where the same exercise was solved in a spreadsheet.
 
+> **What this shows:** Deal maths for M&A: EPS accretion and dilution, payment method, breakeven synergies, and the difference between a naive and a rational market reaction.
+
 The companies and numbers are **fictional** (Northwind buys Bluewater).
 
 ![EPS accretion by payment method](docs/accretion.png)
