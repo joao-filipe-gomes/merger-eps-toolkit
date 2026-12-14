@@ -1,0 +1,12 @@
+Buyer P/E 20.0 | target P/E 12.0 | blended P/E 17.71
+
+Deal                                        New EPS     EPS  Naive px  Rational px
+All stock, no premium                         2.258   12.9%     12.9%         0.0%
+All stock, 30% premium                        2.134    6.7%      6.7%        -5.5%
+All cash (debt 5%), 30% premium               2.307   15.4%     15.4%         2.2%
+50/50, 30% premium                            2.209   10.4%     10.4%        -2.2%
+All stock, 30% premium, 600k synergies        2.495   24.8%     24.8%        10.5%
+
+All stock, 30% premium: 312,000 new shares; old holders keep 76.2%
+Synergies for EPS neutrality: 0 pre-tax a year
+Highest premium that is not dilutive (all stock): 66.7%
